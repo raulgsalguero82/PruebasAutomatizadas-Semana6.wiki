@@ -14,7 +14,8 @@ href="mailto:r.garcia3@uniandes.edu.co"><b>r.garcia3@uniandes.edu.co</b></a><b>)
 <h1>&nbsp;</h1>
 
 <h1> Reporte de Resultados </h1>
-[https://raulgsalguero82.github.io/semana6.html](https://raulgsalguero82.github.io/semana6.html)
+<a href="https://raulgsalguero82.github.io/semana6.html">https://raulgsalguero82.github.io/semana6.html</a>
+
 
 <h1>Funcionalidades probadas durante la semana 5</h1>
 
