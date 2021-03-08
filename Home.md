@@ -13,6 +13,9 @@ href="mailto:r.garcia3@uniandes.edu.co"><b>r.garcia3@uniandes.edu.co</b></a><b>)
 
 <h1>&nbsp;</h1>
 
+<h1> Reporte de Resultados </h1>
+[https://raulgsalguero82.github.io/semana6.html](https://raulgsalguero82.github.io/semana6.html)
+
 <h1>Funcionalidades probadas durante la semana 5</h1>
 
 <table class=MsoTable15Grid4Accent1 border=1 cellspacing=0 cellpadding=0
