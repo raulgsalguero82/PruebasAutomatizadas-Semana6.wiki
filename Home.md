@@ -2173,3 +2173,91 @@ y reporte de diferencias visuales</h1>
 <p class=MsoNormal>&nbsp;</p>
 
 </div>
+
+<h1><span lang=ES style='mso-ansi-language:ES'>Pros y Contras de <span
+class=SpellE>Cypress</span><o:p></o:p></span></h1>
+
+<h2><span lang=ES style='mso-ansi-language:ES'>Pros<o:p></o:p></span></h2>
+
+<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt;mso-list:l2 level1 lfo3'><![if !supportLists]><span
+lang=es-419 style='font-family:Symbol;mso-fareast-font-family:Symbol;
+mso-bidi-font-family:Symbol'><span style='mso-list:Ignore'>·<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
+lang=es-419>Dado que utiliza el patrón Page Object Model, la complejidad del
+DOM es abstraída por la librería, por lo tanto nos podemos enfocar en las
+pruebas y no en los selectores y la manipulación del DOM</span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt;mso-list:l2 level1 lfo3'><![if !supportLists]><span
+lang=es-419 style='font-family:Symbol;mso-fareast-font-family:Symbol;
+mso-bidi-font-family:Symbol'><span style='mso-list:Ignore'>·<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
+lang=es-419>No existen dependencias que mantener manualmente a la hora de
+instalarlo y ejecutarlo</span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt;mso-list:l2 level1 lfo3'><![if !supportLists]><span
+lang=es-419 style='font-family:Symbol;mso-fareast-font-family:Symbol;
+mso-bidi-font-family:Symbol'><span style='mso-list:Ignore'>·<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
+lang=es-419>Hot-realoding que permite editar las pruebas y ver el cambio sin
+tener que volver a correr ningún comando</span></p>
+
+<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt;mso-list:l2 level1 lfo3'><![if !supportLists]><span
+lang=es-419 style='font-family:Symbol;mso-fareast-font-family:Symbol;
+mso-bidi-font-family:Symbol'><span style='mso-list:Ignore'>·<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
+lang=es-419>Permite automatizar versiones ligeras de varios navegadores</span></p>
+
+<h2><span lang=es-419>Contras</span></h2>
+
+<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt;mso-list:l1 level1 lfo5'><![if !supportLists]><span
+lang=es-419 style='font-family:Symbol;mso-fareast-font-family:Symbol;
+mso-bidi-font-family:Symbol'><span style='mso-list:Ignore'>·<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
+lang=es-419>Cypress no ofrece funcionalidades para pruebas en dispositivos
+móviles</span></p>
+
+<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt;mso-list:l1 level1 lfo5'><![if !supportLists]><span
+lang=es-419 style='font-family:Symbol;mso-fareast-font-family:Symbol;
+mso-bidi-font-family:Symbol'><span style='mso-list:Ignore'>·<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
+lang=es-419>Al utilizar el patrón Page Object Model, no se pueden probar
+funcionalidades nativas como subir imagen, enceder la camara, etc </span></p>
+
+<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt;mso-list:l1 level1 lfo5'><![if !supportLists]><span
+lang=es-419 style='font-family:Symbol;mso-fareast-font-family:Symbol;
+mso-bidi-font-family:Symbol'><span style='mso-list:Ignore'>·<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
+lang=es-419>Tiene una serie bugs reportados que hacen que las pruebas fallen ante errores de js de la pagina , mismos que no deberian invalidar las pruebas </span></p>
+
+
+<h1><span lang=ES style='mso-ansi-language:ES'>Pros y Contras de <span
+class=SpellE>Resemblerjs</span><o:p></o:p></span></h1>
+
+<h2><span lang=ES style='mso-ansi-language:ES'>Pros<o:p></o:p></span></h2>
+
+<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt;mso-list:l2 level1 lfo3'><![if !supportLists]><span
+lang=es-419 style='font-family:Symbol;mso-fareast-font-family:Symbol;
+mso-bidi-font-family:Symbol'><span style='mso-list:Ignore'>·<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
+lang=es-419>Permite automatizar comparaciones visuales de la aplicación en un estado especifico </span></p>
+
+<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt;mso-list:l2 level1 lfo3'><![if !supportLists]><span
+lang=es-419 style='font-family:Symbol;mso-fareast-font-family:Symbol;
+mso-bidi-font-family:Symbol'><span style='mso-list:Ignore'>·<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
+lang=es-419>Aporta información importante respecto a los resultados de las comparaciones efectuadas</span></p>
+
+<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt;mso-list:l2 level1 lfo3'><![if !supportLists]><span
+lang=es-419 style='font-family:Symbol;mso-fareast-font-family:Symbol;
+mso-bidi-font-family:Symbol'><span style='mso-list:Ignore'>·<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
+lang=es-419>Permite efectuar ajustes programaticos sobre las capturas y las comparaciones</span></p>
+
+<h2><span lang=es-419>Contras</span></h2>
+
+<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt;mso-list:l1 level1 lfo5'><![if !supportLists]><span
+lang=es-419 style='font-family:Symbol;mso-fareast-font-family:Symbol;
+mso-bidi-font-family:Symbol'><span style='mso-list:Ignore'>·<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
+lang=es-419>Es dificil el ignorar cambios en regiones muy especificas que permitan aislar cambios esperados (Ej: cambios en titulos, textos, etc) </span></p>
+
