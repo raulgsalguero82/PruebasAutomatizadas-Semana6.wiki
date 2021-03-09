@@ -13,9 +13,10 @@ href="mailto:r.garcia3@uniandes.edu.co"><b>r.garcia3@uniandes.edu.co</b></a><b>)
 
 <h1>&nbsp;</h1>
 
-<h1> Reporte de Resultados </h1>
+<h1> Reporte de Regresiones</h1>
 <a href="https://raulgsalguero82.github.io/semana6.html">https://raulgsalguero82.github.io/semana6.html</a>
-
+<h1> Reporte Total Escenarios</h1>
+<img src='https://github.com/raulgsalguero82/PruebasAutomatizadas-Semana6/blob/main/ReporteFeaturesSemana6.png' />
 
 <h1>Funcionalidades probadas durante la semana 5</h1>
 
